@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pripple.in/sitemap.xml
